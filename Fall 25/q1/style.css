@@ -1,0 +1,231 @@
+/* Reset default browser styles for consistency across all elements */
+* {
+  margin: 0;              /* Removes default outer spacing */
+  padding: 0;             /* Removes default inner spacing */
+  box-sizing: border-box; /* Includes padding & border inside width/height */
+}
+
+/* Base styling for the entire page */
+body {
+  font-family: Arial, sans-serif; /* Sets clean, readable font */
+  background: #f5f7fb;            /* Light gray background for soft UI */
+  color: #222;                    /* Default text color (dark gray) */
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;                 /* Enables flexbox layout */
+  justify-content: space-between; /* Pushes items to left & right */
+  align-items: center;           /* Vertically center items */
+  padding: 20px;                 /* Space inside navbar */
+}
+
+/* Logo styling */
+.logo {
+  font-size: 30px;      /* Large text size */
+  font-weight: 700;     /* Bold text */
+  color: #3f46a4;       /* Primary brand color */
+}
+
+/* Navigation links container */
+.nav-links {
+  display: flex; /* Horizontal layout */
+  gap: 28px;     /* Space between links */
+}
+
+/* Individual nav links */
+.nav-links a {
+  text-decoration: none; /* Removes underline */
+  color: #333;           /* Dark gray text */
+  font-weight: 600;      /* Semi-bold */
+}
+
+/* Wrapper for hero section */
+.hero-box-holder{
+    background-color: #eceff4; /* Light background */
+    padding: 30px 15px;        /* Inner spacing */
+}
+
+/* Main hero container */
+.hero-box {
+  display: flex;              /* Side-by-side layout */
+  background: #eef2f7;        /* Soft background color */
+  border-radius: 20px;        /* Rounded corners */
+  overflow: hidden;           /* Prevent overflow outside border */
+  border: 1px solid #dde3ec;  /* Light border */
+}
+
+/* Left & right sections of hero */
+.hero-left,
+.hero-right {
+  flex: 1;              /* Equal width (50/50 split) */
+  padding: 50px 40px;   /* Internal spacing */
+}
+
+/* Left section background */
+.hero-left {
+  background: #eff4ff; /* Slight blue tint */
+}
+
+/* Main heading */
+.hero-left h1 {
+  font-size: 52px;     /* Large headline */
+  line-height: 1.12;   /* Tight spacing between lines */
+  color: #3f46a4;      /* Brand color */
+  margin-bottom: 18px; /* Space below */
+}
+
+/* Subheading */
+.hero-left h3 {
+  font-size: 28px;     
+  color: #50545a;      
+  margin-bottom: 18px; 
+}
+
+/* Paragraph text */
+.hero-left p {
+  font-size: 18px;       
+  line-height: 1.6;      /* Improves readability */
+  color: #666;           
+  max-width: 530px;      /* Prevents too wide text */
+  margin-bottom: 28px;   
+}
+
+/* Feature list container */
+.feature-list {
+  list-style: none;  /* Removes bullets */
+  margin-bottom: 30px;
+}
+
+/* Individual feature items */
+.feature-list li {
+  display: flex;          /* Align icon + text */
+  align-items: center;    /* Vertical alignment */
+  gap: 12px;              /* Space between icon & text */
+  margin-bottom: 16px;    
+  font-size: 22px;        
+  font-weight: 600;       
+  color: #71adec;         
+}
+
+/* Feature icon (square block) */
+.feature-list span {
+  width: 18px;            /* Icon width */
+  height: 18px;           /* Icon height */
+  background: #48c23a;    /* Green color */
+  /* border-radius: 50%; */
+}
+
+/* Button container */
+.btn-group {
+  display: flex; /* Horizontal buttons */
+  gap: 18px;     /* Space between buttons */
+}
+
+/* Shared button styles */
+.learn-btn,
+.watch-btn {
+  padding: 16px 28px;  /* Button size */
+  font-size: 18px;     
+  border-radius: 8px;  /* Rounded corners */
+  font-weight: 700;    
+  cursor: pointer;     /* Pointer on hover */
+}
+
+/* Primary button */
+.learn-btn {
+  background: #47b447; /* Green background */
+  color: white;        
+  border: none;        
+}
+
+/* Secondary button */
+.watch-btn {
+  background: transparent;   /* No background */
+  color: #6f78c8;            /* Blue text */
+  border: 2px solid #6f78c8; /* Border style */
+}
+
+/* Right section (form area) */
+.hero-right {
+  background: #ffffff;      /* White background */
+  display: flex;            
+  align-items: center;      /* Vertical center */
+  justify-content: center;  /* Horizontal center */
+}
+
+/* Form container */
+.form-card {
+  width: 100%;         
+  max-width: 430px;    /* Limits width */
+}
+
+/* Form title */
+.form-card h2 {
+  text-align: center;     
+  color: #3f46a4;         
+  margin-bottom: 24px;    
+  font-size: 32px;        
+}
+
+/* Form labels */
+.form-card label {
+  display: block;          
+  font-weight: 700;        
+  margin-bottom: 8px;      
+  margin-top: 14px;        
+  color: #444;             
+}
+
+/* Input fields */
+.form-card input[type="text"],
+.form-card input[type="email"],
+.form-card input[type="password"] {
+  width: 100%;             
+  padding: 14px 16px;      
+  border: 1px solid #d9dde4;
+  border-radius: 8px;      
+  font-size: 16px;         
+}
+
+/* Checkbox row */
+.checkbox-row {
+  display: flex;          
+  align-items: center;    
+  gap: 10px;              
+  margin: 18px 0 20px;    
+}
+
+/* Checkbox label */
+.checkbox-row label {
+  margin: 0;              
+  font-weight: 500;       
+}
+
+/* Main submit button */
+.primary-btn {
+  width: 100%;            
+  padding: 15px;          
+  border: none;           
+  border-radius: 8px;     
+  background: #3f46a4;    
+  color: white;           
+  font-size: 18px;        
+  font-weight: 700;       
+  cursor: pointer;        
+}
+
+/* Footer note below form */
+.form-note {
+  text-align: center;     
+  margin-top: 20px;       
+  color: #666;            
+}
+
+/* Links inside form note */
+.form-note a,
+.tos {
+  color: #40b04f;         
+  text-decoration: none;  
+  font-weight: 100;       
+}
